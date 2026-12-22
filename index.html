@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Practice world geography with free, accessible quizzes.">
+<title>GeoLearn — Geography practice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./" class="brand"><span class="logo">◎</span> GeoLearn</a><span class="tag">Geography practice</span></header>
+<main>
+<section class="intro"><p class="eyebrow">WORLD GEOGRAPHY</p><h1>Explore the world,<br>one question at a time.</h1><p>Practice capitals, continents and physical geography. No sign-up necessary.</p></section>
+<section id="setup" class="panel"><h2>Choose your topic</h2><div id="topics" class="topics"><button data-topic="all" class="topic active" aria-pressed="true">🌐 Mixed quiz</button><button data-topic="capitals" class="topic" aria-pressed="false">🏙 Capitals</button><button data-topic="continents" class="topic" aria-pressed="false">🗺 Continents</button><button data-topic="physical" class="topic" aria-pressed="false">⛰ Physical geography</button></div><button id="start" class="primary">Start practice →</button><p id="best" class="muted"></p></section>
+<section id="quiz" class="panel" hidden><div class="meta"><span id="progress"></span><button id="quit" class="quiet">End quiz</button></div><progress id="bar" max="8" value="0"></progress><h2 id="question" tabindex="-1"></h2><div id="answers" class="answers"></div><p id="feedback" role="status" aria-live="polite"></p><button id="next" class="primary" hidden>Next question →</button></section>
+<section id="result" class="panel" hidden><p class="eyebrow">PRACTICE COMPLETE</p><h2 id="score" tabindex="-1"></h2><p id="resultText"></p><button id="again" class="primary">Choose another quiz</button></section>
+</main><footer>Free geography learning • Runs locally in your browser</footer><script type="module" src="app.js"></script>
+</body></html>
